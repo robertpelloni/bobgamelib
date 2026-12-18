@@ -41,3 +41,25 @@ family, under the same pattern as blib and btk.
 6. **Stabilization gate.** Combining work in this repo follows the gate
    Robert set Dec 18: library/tooling (btk/blib) and language (blang)
    stabilize first.
+
+---
+
+## Build instructions — added Dec 18, 2026 (documentation only; no build run)
+## Toolchain
+CMake + Ninja across the board (SDL, SFML, Box2D, Bullet3 all ship CMake; enet offers CMake or autotools). SDL's platform dependencies (X11/Wayland dev packages on Linux) must be provisioned first.
+
+## Build order (against the pinned references)
+1. `libs/enet` (no dependencies). 2. `libs/box2d` and `libs/bullet3` (standalone physics). 3. `libs/sdl` (the platform layer). 4. `libs/sfml` last (links system OpenGL/audio, optionally the built SDL line for comparison). raylib stays in blib and is cross-referenced, not rebuilt here.
+
+## Entry points
+Per library: `cmake -S . -B build -G Ninja && ninja -C build -DBUILD_SHARED_LIBS=OFF` for the verification pass.
+
+## Verification a builder runs first
+1. Pin audit against .gitmodules and registry §8. 2. Each library's own tests green (SDL's test suite, Box2D/Bullet testbeds headless). 3. A headless smoke: SDL dummy video/audio drivers + a Box2D world stepped 600 frames with a deterministic checksum.
+
+**Standing constraints on any future build:** the pinned references are
+read-only inputs — never edit inside a submodule; all combined code lands in
+this repo's own tree. Licences are load-bearing: record provenance per
+component before absorbing anything. Any failure stops and is reported;
+nothing is claimed built on the strength of a command merely having run —
+verification output is the evidence.
