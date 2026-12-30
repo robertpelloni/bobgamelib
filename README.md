@@ -23,6 +23,12 @@ The engine seed shelf: platform/windowing, 2D and 3D physics, and game networkin
 | libs/enet | https://github.com/lsalzman/enet.git | 5a9c537fd464b3c6d3c55e1d3bd47588faf71b42 |
 | libs/sdl | https://github.com/libsdl-org/SDL.git | bc7c64216940c5ee76ac3664de43e0b229cefded |
 | libs/sfml | https://github.com/SFML/SFML.git | e4bea241d624a882a7c8fb2886d42e89c78b3a3b |
+| `libs/lua` | lua/lua | `febad3d2559631411aaa9916597617ed5a76a185` | script (Lua interpreter) — promoted from ssmp refs, ruling Dec 29, 2026 |
+| `libs/sol2` | ThePhD/sol2 | `c1f95a773c6f8f4fde8ca3efe872e7286afe4444` | script (Lua C++ binding) — promoted from ssmp refs, ruling Dec 29, 2026 |
+| `libs/flecs` | SanderMertens/flecs | `3f1850fc6fa8e1b94bb79d5822c7307a1f83704e` | ecs — promoted from ssmp refs, ruling Dec 29, 2026 |
+| `libs/ozz-animation` | guillaumeblanc/ozz-animation | `744eb9d99f606eda849acb0b1204f7a3dc20bca1` | anim (skeletal animation runtime; MIT, LICENSE.md read at pin time) — pinned per census, ruling Dec 29, 2026 |
+| `libs/recastnavigation` | recastnavigation/recastnavigation | `b4acaf060c35b1358733a6476f511097c87743f8` | nav (Recast + Detour; Zlib) — pinned per census, ruling Dec 29, 2026 |
+| `libs/meshoptimizer` | zeux/meshoptimizer | `f2b5da2c1fbc763a63f273c0f26fcf7e99e974ce` | asset.pipeline LOD generation (MIT) — pinned per census, ruling Dec 29, 2026 |
 
 Pins were live-verified at staging (Dec 18, 2026) and are read back from this repository's live tree for this rewrite. A pin is the version: a bump is a pin change, verified the same way.
 

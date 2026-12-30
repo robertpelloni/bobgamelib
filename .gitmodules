@@ -13,3 +13,27 @@
 [submodule "libs/enet"]
 	path = libs/enet
 	url = https://github.com/lsalzman/enet.git
+
+[submodule "libs/lua"]
+	path = libs/lua
+	url = https://github.com/lua/lua.git
+
+[submodule "libs/sol2"]
+	path = libs/sol2
+	url = https://github.com/ThePhD/sol2.git
+
+[submodule "libs/flecs"]
+	path = libs/flecs
+	url = https://github.com/SanderMertens/flecs.git
+
+[submodule "libs/ozz-animation"]
+	path = libs/ozz-animation
+	url = https://github.com/guillaumeblanc/ozz-animation.git
+
+[submodule "libs/recastnavigation"]
+	path = libs/recastnavigation
+	url = https://github.com/recastnavigation/recastnavigation.git
+
+[submodule "libs/meshoptimizer"]
+	path = libs/meshoptimizer
+	url = https://github.com/zeux/meshoptimizer.git
