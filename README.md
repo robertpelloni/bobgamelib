@@ -1,6 +1,6 @@
-# bobsgamelibs
+# bobgamelibs
 
-*Renamed from `bobgamelib` on Dec 30, 2026 under Robert's library-name ruling: **boblibs** is the general library, **bobsgamelibs** is the game library, both inside BDK. The old name redirects.*
+*Renamed from `bobgamelib` on Dec 30, 2026 under Robert's library-name ruling: **boblibs** is the general library, **bobgamelibs** is the game library, both inside BDK. The old name redirects.*
 
 **BDK category library — game libraries.** One category library per domain: the domain's major libraries, held as pinned reference submodules, to be combined into a unified library under the BDK program.
 
